@@ -1,21 +1,22 @@
+
 <!-- GitHub Profile - Rogith A (Rogith01) -->
+
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=190&section=header&text=ROGITH%20A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Code%20%E2%80%A2%20Create%20%E2%80%A2%20Conquer%20%7C%20Full-Stack%20%26%20Desktop%20Developer&descAlignY=60&descSize=17&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=190&section=header&text=ROGITH%20A&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Create%20%E2%80%A2%20Innovate%20%E2%80%A2%20Build&descAlignY=60&descSize=18&animation=fadeIn"
     width="100%"
-    alt="Rogith A animated wave header"
+    alt="ROGITH A animated header"
   />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&lines=Building+React+%26+Electron+Desktop+Apps;Shipping+BILLQORA+POS+%26+SEIYALAM+Platforms;Custom+YOLO+Computer+Vision+Workflows;Zero-Cost+Architectures+%26+Thermal+Receipt+UX"
-      alt="Typing SVG"
-    />
-  </a>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&lines=Software+Developer;Building+Web+%26+Desktop+Applications;Create+Innovate+Build"
+    alt="Animated typing introduction"
+  />
 </p>
+
 
 <p align="center">
   <picture>
@@ -27,6 +28,7 @@
 ---
 
 <!-- About Me -->
+
 <h2 align="center">About Me</h2>
 
 <p align="center">
@@ -45,6 +47,7 @@
 ---
 
 <!-- Featured Projects -->
+
 <h2 align="center">Featured Projects</h2>
 
 <p align="center">
@@ -84,7 +87,7 @@
 | Project | What It Does | Highlights |
 | :--- | :--- | :--- |
 | **[BILLQORA](https://billqora-pos.netlify.app)** ([repo](https://github.com/Rogith01/invoice)) | Multi-store supermarket POS & billing (Web + Desktop) | React, Electron, 80mm thermal silent print, WhatsApp click-to-chat receipts, SEO indexed |
-| **[SEIYALAM](https://github.com/Rogith01/SEIYALAM)** | Home & appliance repair service management | AC, TV, washing machine, plumbing & electrical workflows + multi-platform icons |
+| **[SEIYALAM](https://github.com/Rogith01/SEIYALAM)** | Home & appliance repair service management | AC, TV, washing machine, plumbing & electrical workflows |
 | **[Chatbot](https://github.com/Rogith01/chatbot)** | Conversational assistant & deduction workflows | Interactive prompt flows & AI-assisted UX |
 | **[E-Commerce (ETS)](https://github.com/Rogith01/Ecommerce_Website-ETS-Internship)** | Full storefront build from internship work | Responsive catalog, cart & checkout flows |
 
@@ -97,6 +100,7 @@
 ---
 
 <!-- Tech Stack -->
+
 <h2 align="center">Tech Stack & Languages</h2>
 
 <p align="center">
@@ -111,20 +115,35 @@
 ---
 
 <!-- GitHub Stats & Animated Commits -->
+
 <h2 align="center">Activity, Stats & Commit Graph</h2>
+
+<!-- Contribution Snake -->
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rogith01/Rogith01/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rogith01/Rogith01/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Rogith01/Rogith01/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Rogith01/Rogith01/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Rogith01/Rogith01/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Rogith01/Rogith01/output/github-snake.svg"
+      width="100%"
+      alt="GitHub contribution snake animation"
+    />
   </picture>
 </p>
+
+<!-- GitHub Stats -->
 
 <p align="center">
   <a href="https://github.com/Rogith01">
     <img
-      src="https://github-readme-stats.vercel.app/api?username=Rogith01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
+      src="https://github-readme-stats.vercel.app/api?username=Rogith01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
       width="49%"
       alt="Rogith01 GitHub stats"
     />
@@ -148,14 +167,22 @@
   </a>
 </p>
 
+<!-- Live Commit Activity Graph -->
+
+<h3 align="center">Live Commit Activity</h3>
+
 <p align="center">
   <a href="https://github.com/Rogith01">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=Rogith01&theme=tokyo-night&hide_border=true&area=true"
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rogith01&theme=tokyo-night&hide_border=true&area=true"
       width="100%"
-      alt="Commit activity graph"
+      alt="Rogith01 live GitHub commit activity graph"
     />
   </a>
+</p>
+
+<p align="center">
+  <sub>Commit activity graph powered by a Cloudflare Workers deployment.</sub>
 </p>
 
 <picture>
@@ -166,6 +193,7 @@
 ---
 
 <!-- Connect -->
+
 <h2 align="center">Let's Connect</h2>
 
 <p align="center">
